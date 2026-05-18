@@ -83,6 +83,21 @@ export type Permission =
   | 'settings.update'
 
 // ============================================================
+// ROLE
+// ============================================================
+
+export interface Role {
+  id: string
+  businessId?: string
+  name: string
+  description?: string
+  isSystem: boolean
+  permissions: Permission[]
+  createdAt: string
+  updatedAt: string
+}
+
+// ============================================================
 // AUTH / USER
 // ============================================================
 
